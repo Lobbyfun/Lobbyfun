@@ -61,3 +61,7 @@ Abrir http://localhost:8000/. Se necesita internet para descargar Three.js. No r
 - Revisar la consola y la pestaña Network del navegador.
 
 Las versiones visuales antiguas se conservan en assets/archive/ y el historial de Git. No se publican como parte del portafolio.
+
+## Calidad técnica V3
+
+[Guía de calidad, pruebas y CI](QUALITY.md).

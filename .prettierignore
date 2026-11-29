@@ -1,0 +1,7 @@
+assets/
+docs/assets/
+package-lock.json
+.lighthouseci/
+playwright-report/
+test-results/
+node_modules/

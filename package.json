@@ -1,0 +1,28 @@
+{
+  "name": "lobbyfun-blue-core",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "serve": "python -u -m http.server 4173 --bind 127.0.0.1 --directory docs",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test tests/unit/*.test.js",
+    "test:e2e": "playwright test",
+    "lighthouse": "lhci collect && lhci assert",
+    "check": "npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.22.0",
+    "@lhci/cli": "0.14.0",
+    "@playwright/test": "1.51.1",
+    "eslint": "9.22.0",
+    "globals": "16.0.0",
+    "prettier": "3.5.3",
+    "three": "0.170.0"
+  }
+}

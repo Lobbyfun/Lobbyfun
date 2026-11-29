@@ -78,7 +78,7 @@ Arquitectura de software · Seguridad de aplicaciones · Bases de datos · Exper
 <img src="https://github-readme-stats.vercel.app/api?username=Lobbyfun&amp;show_icons=true&amp;hide_border=true&amp;bg_color=071c3d&amp;title_color=83caff&amp;text_color=e2efff&amp;icon_color=49adff" alt="Estadísticas públicas de Lobbyfun" width="48%">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lobbyfun&amp;layout=compact&amp;hide_border=true&amp;bg_color=071c3d&amp;title_color=83caff&amp;text_color=e2efff" alt="Lenguajes de repositorios públicos" width="40%">
 
-[Arquitectura del portafolio](architecture/README.md) · [Explorar repositorios públicos](https://github.com/Lobbyfun?tab=repositories) · [Actividad](https://github.com/Lobbyfun)
+[Arquitectura del portafolio](architecture/README.md) · [Calidad técnica y pruebas](architecture/QUALITY.md) · [Explorar repositorios públicos](https://github.com/Lobbyfun?tab=repositories) · [Actividad](https://github.com/Lobbyfun)
 
 </div>
 
@@ -93,3 +93,4 @@ Arquitectura de software · Seguridad de aplicaciones · Bases de datos · Exper
 <sub>LOBBYFUN · Cusco, Perú</sub>
 
 </div>
+
