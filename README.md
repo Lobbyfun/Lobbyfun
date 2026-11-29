@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Lobbyfun — Disciplina, código y propósito" width="100%">
+<img src="assets/profile-banner.svg" alt="Lobbyfun — Resiliencia en cada línea de código" width="100%">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Lobbyfun-182923?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lobbyfun)
 [![Ubicación](https://img.shields.io/badge/Cusco-Perú-546b46?style=for-the-badge)](https://github.com/Lobbyfun)
@@ -8,41 +8,41 @@
 
 </div>
 
-## 01 / Sobre mí
+## 01 / Identidad
 
-Soy estudiante de **Desarrollo de Sistemas de Información** y soldado licenciado. Aplico la disciplina, la constancia y el compromiso a la ingeniería de software. Me interesa construir sistemas que resuelvan problemas reales, desde aplicaciones de gestión hasta herramientas de análisis de datos y visualización interactiva.
+Soy estudiante de **Desarrollo de Sistemas de Información** y soldado licenciado. La disciplina que aprendí forma parte de mi manera de desarrollar software: afrontar los desafíos, aprender de los errores y seguir construyendo con propósito.
 
-- Desarrollo de aplicaciones web y sistemas de información.
-- Arquitectura de software, bases de datos y seguridad.
-- Investigación aplicada, análisis de datos y visualización.
+> No busco escribir código perfecto desde el primer intento. Busco ser mejor con cada intento.
 
-## 02 / Proyecto destacado
+## 02 / Resiliencia en cada línea de código
 
-### KHIPUMATCH — Inteligencia estructural del quipu
+```csharp
+while (!objetivoAlcanzado)
+{
+    try
+    {
+        Construir();
+        Probar();
+        objetivoAlcanzado = Validar();
+    }
+    catch (Exception error)
+    {
+        Aprender(error);
+    }
 
-> Tecnología al servicio de la memoria andina.
+    Mejorar();
+}
+```
 
-Plataforma desarrollada para la **Hackatón Global del Quipu 2026**, orientada a identificar los cinco quipus arqueológicos con mayor similitud estructural respecto al modelo etnohistórico de Huánuco.
+*Una representación simbólica de mi filosofía de desarrollo.*
 
-| Corpus analizado | Candidatos principales | Permutaciones por ficha |
-| :---: | :---: | :---: |
-| **582 quipus** | **Top 5** | **1,000** |
-
-- Comparación numérica, física y cromática mediante modelos matemáticos explícitos.
-- Visualización interactiva del corpus y comparación de candidatos.
-- Validación estadística reproducible y tratamiento explícito de datos faltantes.
-
-[![Explorar proyecto](https://img.shields.io/badge/Explorar-KHIPUMATCH-546b46?style=for-the-badge&logo=github)](https://github.com/Lobbyfun/KHIPUMATCH)
-[![Aplicación web](https://img.shields.io/badge/Aplicación-web-b28450?style=for-the-badge&logo=githubpages&logoColor=white)](https://lobbyfun.github.io/KHIPUMATCH/)
-[![Notebook](https://img.shields.io/badge/Validación-Notebook-273c32?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/Lobbyfun/KHIPUMATCH/blob/HEAD/notebooks/validacion_khipumatch.ipynb)
-
-### Otros proyectos públicos
-
-| Proyecto | Enfoque |
+| Principio | Cómo lo aplico |
 | --- | --- |
-| [Dmarchelos](https://github.com/Lobbyfun/Dmarchelos) | Aplicación web en PHP con catálogo, carrito y flujo de compra. |
-| [restaurant](https://github.com/Lobbyfun/restaurant) | Proyecto académico de desarrollo web para restaurantes. |
-| [PROYECTOCALCULADORA2G](https://github.com/Lobbyfun/PROYECTOCALCULADORA2G) | Proyecto académico de calculadora en entorno .NET. |
+| Disciplina | Aprender y construir con constancia. |
+| Resiliencia | Transformar los errores en oportunidades de mejora. |
+| Adaptabilidad | Cambiar de estrategia sin abandonar el propósito. |
+| Calidad | Probar, documentar y refactorizar. |
+| Responsabilidad | Crear soluciones útiles, seguras y mantenibles. |
 
 ## 03 / Tecnologías
 
@@ -74,7 +74,7 @@ Estoy interesado en colaborar en proyectos de software, investigación tecnológ
 
 <div align="center">
 
-**Disciplina para aprender. Constancia para construir. Propósito para innovar.**
+**El progreso no se mide por las veces que acertamos, sino por lo que aprendemos y construimos después de cada error.**
 
 <sub>Lobbyfun · Cusco, Perú</sub>
 
