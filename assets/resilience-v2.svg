@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="470" viewBox="0 0 1280 470" role="img" aria-labelledby="title desc">
+<title id="title">LOBBYFUN — Resiliencia en cada línea de código</title>
+<desc id="desc">Identidad de desarrollador con terminal y bloques isométricos que representan crecimiento, no estadísticas reales.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080f10"/><stop offset=".57" stop-color="#111e19"/><stop offset="1" stop-color="#1b3026"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#91b476" stop-opacity=".23"/><stop offset="1" stop-color="#91b476" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4f6ec"/><stop offset="1" stop-color="#a8c49b"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#8ca875"/><stop offset="1" stop-color="#d4ae71"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#c5dbb6" stroke-opacity=".045"/></pattern>
+<filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.7"><feGaussianBlur stdDeviation="13"/></filter>
+<filter id="glow" x="-.7" y="-.7" width="2.4" height="2.4"><feGaussianBlur stdDeviation="5"/></filter>
+<clipPath id="frame"><rect width="1280" height="470" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1280" height="470" fill="url(#bg)"/><rect width="1280" height="470" fill="url(#grid)"/>
+<ellipse cx="985" cy="222" rx="385" ry="310" fill="url(#light)"/>
+<path d="M720 0L1280 0L1280 470L850 470Z" fill="#92b681" opacity=".025"/>
+<path d="M32 0H1248M32 469H1248" stroke="#b5d19d" opacity=".4"/>
+<path d="M44 54V30H68M1212 30H1236V54M44 416V440H68M1212 440H1236V416" stroke="#9bb68b" fill="none" opacity=".7" stroke-width="1.5"/>
+<g font-family="ui-monospace,Consolas,monospace">
+<circle cx="72" cy="65" r="4" fill="#bfd69b"/><text x="85" y="70" fill="#b1c6a7" font-size="14" letter-spacing="2">DEVELOPER / CUSCO, PERÚ</text>
+<text x="1207" y="65" text-anchor="end" fill="#a8bf9b" font-size="12" letter-spacing="2">IDENTITY / 02</text>
+</g>
+<text x="68" y="174" fill="#050a08" opacity=".7" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="98" letter-spacing="-5">LOBBYFUN.</text>
+<text x="65" y="167" fill="url(#metal)" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="98" letter-spacing="-5">LOBBYFUN<tspan fill="#d4ae71">.</tspan></text>
+<rect x="72" y="190" width="80" height="3" rx="1.5" fill="url(#edge)"/>
+<text x="70" y="232" fill="#edf0e7" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600">Resiliencia en cada línea de código.</text>
+<text x="72" y="266" fill="#a5b9aa" font-family="Arial,Helvetica,sans-serif" font-size="19">Disciplina para aprender. Carácter para continuar.</text>
+<g>
+<rect x="67" y="304" width="590" height="112" rx="13" fill="#000" opacity=".35" filter="url(#shadow)"/>
+<rect x="70" y="296" width="590" height="112" rx="13" fill="#0a1211" stroke="#54715b" stroke-opacity=".7"/>
+<path d="M70 324H660" stroke="#54715b" stroke-opacity=".45"/>
+<g fill="#849d76"><circle cx="87" cy="310" r="3"/><circle cx="99" cy="310" r="3" opacity=".65"/><circle cx="111" cy="310" r="3" opacity=".35"/></g>
+<g font-family="ui-monospace,Consolas,monospace" font-size="12.5">
+<text x="127" y="314" fill="#96a89a">resilience.cs</text>
+<text x="88" y="349" fill="#69806d">01</text><text x="119" y="349" fill="#bcdba7">while</text><text x="164" y="349" fill="#dce7d8">(!goalReached) {</text>
+<text x="88" y="370" fill="#69806d">02</text><text x="136" y="370" fill="#d3b579">Learn(); Adapt(); Build();</text>
+<text x="88" y="391" fill="#69806d">03</text><text x="119" y="391" fill="#dce7d8">}</text><rect x="132" y="380" width="7" height="13" rx="1" fill="#bcdba7"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.4;.5;.9;1" dur="1.6s" repeatCount="indefinite"/></rect>
+</g>
+</g>
+<g>
+<path d="M984 190L1180 288L984 386L788 288Z" fill="#000" opacity=".5" filter="url(#shadow)"/>
+<path d="M984 184L1198 291L984 398L770 291Z" fill="#172c24" stroke="#7e9d78" stroke-opacity=".35"/>
+<path d="M770 291L984 398V409L770 302Z" fill="#192a23"/><path d="M984 398L1198 291V302L984 409Z" fill="#0b1714"/>
+<path d="M984 184L1198 291L984 398L770 291Z" fill="none" stroke="url(#edge)" stroke-opacity=".55"/>
+<g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M945 217L984 236V250L945 231Z" fill="#344b40"/><path d="M984 236L1023 217V231L984 250Z" fill="#20382f"/><path d="M984 198L1023 217L984 236L945 217Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M903 225L942 244V271L903 252Z" fill="#344b40"/><path d="M942 244L981 225V252L942 271Z" fill="#20382f"/><path d="M942 206L981 225L942 244L903 225Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M987 220L1026 239V271L987 252Z" fill="#344b40"/><path d="M1026 239L1065 220V252L1026 271Z" fill="#20382f"/><path d="M1026 201L1065 220L1026 239L987 220Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M861 253L900 272V292L861 273Z" fill="#344b40"/><path d="M900 272L939 253V273L900 292Z" fill="#20382f"/><path d="M900 234L939 253L900 272L861 253Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M945 225L984 244V292L945 273Z" fill="#344b40"/><path d="M984 244L1023 225V273L984 292Z" fill="#20382f"/><path d="M984 206L1023 225L984 244L945 225Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M1029 251L1068 270V292L1029 273Z" fill="#344b40"/><path d="M1068 270L1107 251V273L1068 292Z" fill="#20382f"/><path d="M1068 232L1107 251L1068 270L1029 251Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M819 282L858 301V313L819 294Z" fill="#344b40"/><path d="M858 301L897 282V294L858 313Z" fill="#20382f"/><path d="M858 263L897 282L858 301L819 282Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M903 260L942 279V313L903 294Z" fill="#344b40"/><path d="M942 279L981 260V294L942 313Z" fill="#20382f"/><path d="M942 241L981 260L942 279L903 260Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M987 279L1026 298V313L987 294Z" fill="#344b40"/><path d="M1026 298L1065 279V294L1026 313Z" fill="#20382f"/><path d="M1026 260L1065 279L1026 298L987 279Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M1071 242L1110 261V313L1071 294Z" fill="#344b40"/><path d="M1110 261L1149 242V294L1110 313Z" fill="#20382f"/><path d="M1110 223L1149 242L1110 261L1071 242Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M861 258L900 277V334L861 315Z" fill="#344b40"/><path d="M900 277L939 258V315L900 334Z" fill="#20382f"/><path d="M900 239L939 258L900 277L861 258Z" fill="#59715c"/></g><g stroke="#d2e6aa" stroke-opacity=".85" stroke-width="1.2" stroke-linejoin="round"><path d="M945 233L984 252V334L945 315Z" fill="#748d5c"/><path d="M984 252L1023 233V315L984 334Z" fill="#435c43"/><path d="M984 214L1023 233L984 252L945 233Z" fill="#c5d9a0"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M1029 239L1068 258V334L1029 315Z" fill="#344b40"/><path d="M1068 258L1107 239V315L1068 334Z" fill="#20382f"/><path d="M1068 220L1107 239L1068 258L1029 239Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M903 305L942 324V355L903 336Z" fill="#344b40"/><path d="M942 324L981 305V336L942 355Z" fill="#20382f"/><path d="M942 286L981 305L942 324L903 305Z" fill="#59715c"/></g><g stroke="#75977c" stroke-opacity=".47" stroke-width="1.2" stroke-linejoin="round"><path d="M987 301L1026 320V355L987 336Z" fill="#344b40"/><path d="M1026 320L1065 301V336L1026 355Z" fill="#20382f"/><path d="M1026 282L1065 301L1026 320L987 301Z" fill="#59715c"/></g><g stroke="#d2e6aa" stroke-opacity=".85" stroke-width="1.2" stroke-linejoin="round"><path d="M945 252L984 271V376L945 357Z" fill="#748d5c"/><path d="M984 271L1023 252V357L984 376Z" fill="#435c43"/><path d="M984 233L1023 252L984 271L945 252Z" fill="#c5d9a0"/></g>
+<g transform="translate(0,-3)"><animateTransform attributeName="transform" type="translate" values="0 -3;0 -14;0 -3" dur="5s" repeatCount="indefinite"/>
+<path d="M984 83L1000 92L984 101L968 92Z" fill="#e3cd92" opacity=".5" filter="url(#glow)"/><path d="M984 81L999 90L984 99L969 90Z" fill="none" stroke="#e3cd92" stroke-width="2"/>
+</g>
+<path d="M1111 136H1167V112H1204" stroke="#c6dca8" stroke-opacity=".65" stroke-width="1.1" fill="none" stroke-dasharray="3 4"/>
+<text x="1204" y="104" text-anchor="end" fill="#c8d9ba" font-family="monospace" font-size="12" letter-spacing="1">ITERATE</text>
+</g>
+<text x="1206" y="440" text-anchor="end" font-family="monospace" font-size="12" letter-spacing="2" fill="#9ab299">PROGRESS / NOT PERFECTION</text>
+</g>
+<rect x="1" y="1" width="1278" height="468" rx="23" fill="none" stroke="#90a784" stroke-opacity=".45"/>
+</svg>
