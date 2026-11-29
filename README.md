@@ -1,84 +1,77 @@
 <div align="center">
 
-<img src="assets/resilience-v2.svg" alt="LOBBYFUN — Resiliencia en cada línea de código. Terminal de desarrollo y bloques isométricos de crecimiento." width="100%">
+<img src="assets/blue-core.svg" width="100%" alt="LOBBYFUN — Resiliencia en cada línea de código. Núcleo azul tridimensional animado.">
 
-[![GitHub](https://img.shields.io/badge/LOBBYFUN-111e19?style=for-the-badge&logo=github&logoColor=c5d9a0)](https://github.com/Lobbyfun)
-[![Cusco, Perú](https://img.shields.io/badge/CUSCO%20%2F%20PERÚ-344b40?style=for-the-badge)](https://github.com/Lobbyfun)
-[![Seguidores](https://img.shields.io/github/followers/Lobbyfun?style=for-the-badge&label=FOLLOW&color=435c43&logo=github)](https://github.com/Lobbyfun?tab=followers)
+[![GitHub](https://img.shields.io/badge/LOBBYFUN-071c3d?style=for-the-badge&logo=github&logoColor=83caff)](https://github.com/Lobbyfun)
+[![Perú](https://img.shields.io/badge/CUSCO%20%2F%20PERÚ-123b73?style=for-the-badge)](https://github.com/Lobbyfun)
+[![Follow](https://img.shields.io/github/followers/Lobbyfun?style=for-the-badge&label=FOLLOW&color=155bb5)](https://github.com/Lobbyfun?tab=followers)
 
-**LEARN. ADAPT. BUILD. REPEAT.**
+### CODE WITH PURPOSE. BUILD WITH DISCIPLINE.
 
 </div>
 
-## 01 — Más allá del código
+## 01 / Identidad
 
-Soy estudiante de **Desarrollo de Sistemas de Información** y soldado licenciado. La disciplina forma parte de mi manera de afrontar los retos: aprender bajo presión, adaptarme cuando una estrategia falla y seguir construyendo con propósito.
+Soy estudiante de **Desarrollo de Sistemas de Información** y soldado licenciado. Desarrollo software con disciplina, curiosidad y pasión por resolver problemas reales. Mi objetivo es construir soluciones que inspiren confianza por su diseño, seguridad y calidad técnica.
 
-> No busco escribir código perfecto desde el primer intento. Busco ser mejor con cada intento.
+> La resiliencia no consiste en repetir el mismo intento, sino en aprender, adaptar la estrategia y construir algo mejor.
 
-## 02 — Resilience by design
+## 02 / Engineering mindset
 
 ```csharp
-// Una representación de mi filosofía, no una aplicación ejecutable.
+// Filosofía de desarrollo — ejemplo conceptual.
 while (!objetivoAlcanzado)
 {
-    try
-    {
-        Construir();
-        Probar();
-        objetivoAlcanzado = Validar();
-    }
-    catch (Exception error)
-    {
-        Aprender(error);
-        AdaptarEstrategia();
-    }
+    Analizar();
+    Construir();
+    Probar();
 
-    Mejorar();
+    if (Validar())
+        objetivoAlcanzado = true;
+    else
+        AdaptarEstrategia();
 }
 ```
 
-| Principio | Compromiso |
+| Principio | Práctica de ingeniería |
 | :--- | :--- |
-| **01 / Disciplina** | Constancia incluso cuando falta motivación. |
-| **02 / Resiliencia** | Aprender de cada fallo y volver a intentarlo con criterio. |
-| **03 / Adaptabilidad** | Cambiar el método sin perder el propósito. |
-| **04 / Calidad** | Probar, documentar y refactorizar. |
+| **Seguridad** | Validar entradas, proteger datos y controlar permisos. |
+| **Precisión** | Diseñar, probar y verificar antes de entregar. |
+| **Pasión** | Explorar nuevas tecnologías y construir soluciones útiles. |
+| **Resiliencia** | Diagnosticar errores, aprender y mejorar el diseño. |
 
-## 03 — Development stack
+## 03 / Technology stack
 
 <div align="center">
 
-**INTERFACES & EXPERIENCIAS**
+**FRONTEND & VISUAL EXPERIENCES**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,threejs" alt="HTML, CSS, JavaScript, Three.js">
+<img src="https://skillicons.dev/icons?i=html,css,js,threejs&amp;theme=dark" alt="HTML, CSS, JavaScript, Three.js">
 
-**SISTEMAS & DATOS**
+**BACKEND & DATA**
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,nodejs,python,mysql,sqlite" alt="C#, .NET, PHP, Laravel, Node.js, Python, MySQL, SQLite">
+<img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,nodejs,python,mysql,sqlite&amp;theme=dark" alt="C#, .NET, PHP, Laravel, Node.js, Python, MySQL, SQLite">
 
-**ENTORNO DE DESARROLLO**
+**DEVELOPMENT ENVIRONMENT**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,windows" alt="Git, GitHub, VS Code, Visual Studio, Windows">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,windows&amp;theme=dark" alt="Git, GitHub, VS Code, Visual Studio, Windows">
 
-<sub>Tecnologías que utilizo o estudio en mis proyectos.</sub>
+<sub>Tecnologías que utilizo o estudio.</sub>
 
 </div>
 
-## 04 — Current focus
+## 04 / Engineering focus
 
-- Arquitectura de software y sistemas de información.
-- Desarrollo web, visualización interactiva y experiencias 3D.
-- Seguridad, bases de datos y calidad de código.
+Arquitectura de software · Seguridad de aplicaciones · Bases de datos · Experiencias web 3D · Pruebas y mejora continua.
 
-## 05 — Activity / Never stop learning
+## 05 / GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Lobbyfun&amp;show_icons=true&amp;hide_border=true&amp;bg_color=111e19&amp;title_color=c5d9a0&amp;text_color=dce7d8&amp;icon_color=d4ae71" alt="Estadísticas públicas de GitHub de Lobbyfun" width="48%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lobbyfun&amp;layout=compact&amp;hide_border=true&amp;bg_color=111e19&amp;title_color=c5d9a0&amp;text_color=dce7d8" alt="Lenguajes de los repositorios públicos de Lobbyfun" width="40%">
+<img src="https://github-readme-stats.vercel.app/api?username=Lobbyfun&amp;show_icons=true&amp;hide_border=true&amp;bg_color=071c3d&amp;title_color=83caff&amp;text_color=e2efff&amp;icon_color=49adff" alt="Estadísticas públicas de Lobbyfun" width="48%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lobbyfun&amp;layout=compact&amp;hide_border=true&amp;bg_color=071c3d&amp;title_color=83caff&amp;text_color=e2efff" alt="Lenguajes de repositorios públicos" width="40%">
 
-[Explorar repositorios](https://github.com/Lobbyfun?tab=repositories) · [Actividad en GitHub](https://github.com/Lobbyfun)
+[Explorar repositorios públicos](https://github.com/Lobbyfun?tab=repositories) · [Actividad](https://github.com/Lobbyfun)
 
 </div>
 
@@ -86,10 +79,10 @@ while (!objetivoAlcanzado)
 
 <div align="center">
 
-**PROGRESS / NOT PERFECTION**
+**LEARN. ADAPT. BUILD. REPEAT.**
 
-La presión no determina mi destino. Mi respuesta ante ella define mi camino.
+*La confianza se construye con decisiones técnicas, trabajo constante y resultados verificables.*
 
-<sub>LOBBYFUN © · Cusco, Perú · Built with purpose.</sub>
+<sub>LOBBYFUN · Cusco, Perú</sub>
 
 </div>
