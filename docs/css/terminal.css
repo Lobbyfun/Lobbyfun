@@ -1,0 +1,60 @@
+.code {
+  background:#0b1529;
+  border:1px solid #28446b;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 18px 65px #0004
+}
+.codehead {
+  padding:13px 18px;
+  border-bottom:1px solid #243952;
+  color:#7e9bc2;
+  display:flex;
+  justify-content:space-between
+}
+.code pre {
+  margin:0;
+  padding:25px;
+  font:clamp(12px,1.6vw,15px)/1.85 Consolas,monospace;
+  overflow:auto;
+  color:#d7e6f9
+}
+.kw {
+  color:#77adff
+}
+.fn {
+  color:#93e2ff
+}
+.cm {
+  color:#7892b3
+}
+.codehead {
+  align-items:center
+}
+.codehead button {
+  background:#142b4a;
+  color:#b7dcff;
+  border:1px solid #385d8d;
+  border-radius:20px;
+  padding:4px 10px;
+  font:inherit;
+  cursor:pointer
+}
+.typing-cursor {
+  display:inline-block;
+  width:.55em;
+  height:1.1em;
+  vertical-align:text-bottom;
+  background:#79d5ff;
+  animation:cursor-blink 1s step-end infinite
+}
+@keyframes cursor-blink {
+  50% {
+  opacity:0
+}
+}
+@media(prefers-reduced-motion:reduce) {
+  .typing-cursor {
+  display:none
+}
+}

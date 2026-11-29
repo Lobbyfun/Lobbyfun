@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/blue-core.svg" width="100%" alt="LOBBYFUN — Resiliencia en cada línea de código. Núcleo azul tridimensional animado.">
+<img src="assets/profile/blue-core.svg" width="100%" alt="LOBBYFUN — Resiliencia en cada línea de código. Núcleo azul tridimensional animado.">
 
 [![GitHub](https://img.shields.io/badge/LOBBYFUN-071c3d?style=for-the-badge&logo=github&logoColor=83caff)](https://github.com/Lobbyfun)
 [![Perú](https://img.shields.io/badge/CUSCO%20%2F%20PERÚ-123b73?style=for-the-badge)](https://github.com/Lobbyfun)
@@ -18,7 +18,7 @@ Soy estudiante de **Desarrollo de Sistemas de Información** y soldado licenciad
 
 ## 02 / Engineering mindset
 
-<img src="assets/mindset-terminal.svg" width="100%" alt="Terminal C# animada: analizar, construir, probar, validar y adaptar la estrategia hasta alcanzar el objetivo.">
+<img src="assets/profile/mindset-terminal.svg" width="100%" alt="Terminal C# animada: analizar, construir, probar, validar y adaptar la estrategia hasta alcanzar el objetivo.">
 
 <details>
 <summary>Ver código fuente / copiar</summary>
@@ -78,7 +78,7 @@ Arquitectura de software · Seguridad de aplicaciones · Bases de datos · Exper
 <img src="https://github-readme-stats.vercel.app/api?username=Lobbyfun&amp;show_icons=true&amp;hide_border=true&amp;bg_color=071c3d&amp;title_color=83caff&amp;text_color=e2efff&amp;icon_color=49adff" alt="Estadísticas públicas de Lobbyfun" width="48%">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lobbyfun&amp;layout=compact&amp;hide_border=true&amp;bg_color=071c3d&amp;title_color=83caff&amp;text_color=e2efff" alt="Lenguajes de repositorios públicos" width="40%">
 
-[Explorar repositorios públicos](https://github.com/Lobbyfun?tab=repositories) · [Actividad](https://github.com/Lobbyfun)
+[Arquitectura del portafolio](architecture/README.md) · [Explorar repositorios públicos](https://github.com/Lobbyfun?tab=repositories) · [Actividad](https://github.com/Lobbyfun)
 
 </div>
 
