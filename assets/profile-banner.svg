@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Lobbyfun — Disciplina, código y propósito</title>
-<desc id="desc">Banner oscuro con tipografía clara, detalles verdes y un motivo geométrico inspirado en los quipus.</desc>
+<title id="title">Lobbyfun — Resiliencia en cada línea de código</title>
+<desc id="desc">Banner oscuro con tipografía clara, detalles verdes y un gráfico de avance inspirado en un historial de commits.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1514"/><stop offset="1" stop-color="#182923"/></linearGradient>
 <linearGradient id="accent"><stop stop-color="#a4c38b"/><stop offset="1" stop-color="#d6a568"/></linearGradient>
@@ -12,16 +12,14 @@
 <path d="M50 53H110" stroke="#b3ce98" stroke-width="3" stroke-linecap="round"/>
 <text x="50" y="79" font-family="monospace" font-size="14" fill="#b3ce98" letter-spacing="3">SOFTWARE DEVELOPMENT / PERÚ</text>
 <text x="46" y="163" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="700" fill="#f2f4eb" letter-spacing="-3">LOBBYFUN<tspan fill="#b3ce98">.</tspan></text>
-<text x="50" y="205" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#d0ddd0">Disciplina, código y propósito.</text>
-<text x="50" y="258" font-family="monospace" font-size="13" fill="#a3b5a7" letter-spacing="1.6">BUILD SYSTEMS. SOLVE REAL PROBLEMS.</text>
-<g fill="none" stroke-linecap="round">
-<path d="M795 80Q955 36 1138 91" stroke="#a4c38b" stroke-opacity=".2" stroke-width="1"/>
-<path d="M795 95Q955 51 1138 106" stroke="#a4c38b" stroke-opacity=".2" stroke-width="1"/>
-<path d="M790 111Q955 65 1140 122" stroke="url(#accent)" stroke-width="5"/>
-<g stroke="#a4c38b" stroke-width="2.5">
-<path d="M830 102Q824 162 843 246"/><path d="M870 94Q860 165 876 223"/><path d="M910 88Q898 162 919 260"/><path d="M950 88Q940 166 957 238"/><path d="M990 91Q980 167 1000 252"/><path d="M1030 97Q1019 164 1040 220"/><path d="M1070 106Q1059 178 1082 253"/><path d="M1110 115Q1099 170 1120 230"/>
+<text x="50" y="205" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#d0ddd0">Resiliencia en cada línea de código.</text>
+<text x="50" y="258" font-family="monospace" font-size="13" fill="#a3b5a7" letter-spacing="1.6">LEARN. ADAPT. BUILD. REPEAT.</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M790 232H1140M790 180H1140M790 128H1140M790 76H1140" stroke="#a4c38b" opacity=".13"/>
+<path d="M806 223L852 184L892 205L944 145L986 170L1037 104L1073 123L1126 66" stroke="url(#accent)" stroke-width="4"/>
+<g fill="#182923" stroke="#a4c38b" stroke-width="3"><circle cx="806" cy="223" r="6"/><circle cx="852" cy="184" r="6"/><circle cx="892" cy="205" r="6"/><circle cx="944" cy="145" r="6"/><circle cx="986" cy="170" r="6"/><circle cx="1037" cy="104" r="6"/><circle cx="1073" cy="123" r="6"/></g>
+<circle cx="1126" cy="66" r="8" fill="#d6a568" stroke="#d6a568"/>
+<path d="M842 74l-24 20 24 20m33-40 24 20-24 20m-11-45-12 50" stroke="#a4c38b" stroke-width="3" opacity=".6"/>
 </g>
-<g stroke="#d6a568" stroke-width="4"><path d="M828 157l9 3m-8 17l9 3M862 135l9 3m-8 48l9 3M903 143l9 3m-7 19l9 3m-4 47l9 3M943 124l9 3m-5 57l9 3M984 155l9 3m-5 20l9 3M1024 145l9 3m-5 31l9 3M1066 163l9 3m-6 52l9 3M1105 154l9 3"/></g>
-</g>
-<text x="1138" y="274" text-anchor="end" font-family="monospace" font-size="11" fill="#9caf9f" letter-spacing="2">ANDES / TECHNOLOGY</text>
+<text x="1138" y="274" text-anchor="end" font-family="monospace" font-size="11" fill="#9caf9f" letter-spacing="2">PROGRESS / NOT PERFECTION</text>
 </svg>
