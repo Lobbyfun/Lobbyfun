@@ -18,6 +18,11 @@ Soy estudiante de **Desarrollo de Sistemas de Información** y soldado licenciad
 
 ## 02 / Engineering mindset
 
+<img src="assets/mindset-terminal.svg" width="100%" alt="Terminal C# animada: analizar, construir, probar, validar y adaptar la estrategia hasta alcanzar el objetivo.">
+
+<details>
+<summary>Ver código fuente / copiar</summary>
+
 ```csharp
 // Filosofía de desarrollo — ejemplo conceptual.
 while (!objetivoAlcanzado)
@@ -32,6 +37,8 @@ while (!objetivoAlcanzado)
         AdaptarEstrategia();
 }
 ```
+
+</details>
 
 | Principio | Práctica de ingeniería |
 | :--- | :--- |
