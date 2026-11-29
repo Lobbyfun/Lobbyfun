@@ -10,7 +10,7 @@
 @media(max-width:900px){.wrap{width:calc(100% - 48px)}.hero{grid-template-columns:1fr;min-height:auto;padding-top:65px}.scene{min-height:420px}.about{grid-template-columns:1fr;gap:25px}.principles{grid-template-columns:repeat(2,1fr)}.stack{grid-template-columns:1fr}.section{padding:75px 0}.navlinks{gap:15px}.closing{align-items:start;flex-direction:column}}
 @media(max-width:520px){.wrap{width:calc(100% - 32px)}.nav{height:65px}.navlinks{display:none}.hero h1{font-size:clamp(54px,13vw,75px)}.hero{padding:55px 0 25px}.scene{min-height:320px}.ticker{font-size:9px;flex-wrap:wrap;gap:12px}.principles{grid-template-columns:1fr 1fr}.tile{padding:16px;min-height:190px}.tile h3{font-size:19px}.tile p{font-size:13px}.about p{font-size:17px}.section{padding:65px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-</style>
+.codehead{align-items:center}.codehead button{background:#142b4a;color:#b7dcff;border:1px solid #385d8d;border-radius:20px;padding:4px 10px;font:inherit;cursor:pointer}.typing-cursor{display:inline-block;width:.55em;height:1.1em;vertical-align:text-bottom;background:#79d5ff;animation:cursor-blink 1s step-end infinite}@keyframes cursor-blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.typing-cursor{display:none}}</style>
 </head>
 <body>
 <div class="wrap">
@@ -23,7 +23,7 @@
 <div class="scene-bottom mono"><span id="hint">Vista de respaldo disponible</span><button id="pause" type="button" hidden aria-pressed="false">Pausar</button></div></div>
 </section>
 <div class="ticker mono"><span>Engineering mindset</span><span>01 — Learn</span><span>02 — Adapt</span><span>03 — Build</span><span>04 — Repeat</span></div>
-<section id="identidad" class="section"><div class="section-label mono">01 / Identidad</div><h2>El error no es el final.<br><span class="blue">Es información.</span></h2><div class="about"><div><p>Soy estudiante de Desarrollo de Sistemas de Información y soldado licenciado. Mi manera de construir software se basa en aprender, probar, adaptar y mejorar.</p><p>Me interesa la arquitectura de sistemas, las interfaces interactivas, las bases de datos y el desarrollo seguro. Busco que cada decisión técnica tenga un propósito.</p></div><div class="code"><div class="codehead mono"><span>● ● ●</span><span>mindset.cs</span></div><pre><span class="cm">// Filosofía conceptual de desarrollo</span>
+<section id="identidad" class="section"><div class="section-label mono">01 / Identidad</div><h2>El error no es el final.<br><span class="blue">Es información.</span></h2><div class="about"><div><p>Soy estudiante de Desarrollo de Sistemas de Información y soldado licenciado. Mi manera de construir software se basa en aprender, probar, adaptar y mejorar.</p><p>Me interesa la arquitectura de sistemas, las interfaces interactivas, las bases de datos y el desarrollo seguro. Busco que cada decisión técnica tenga un propósito.</p></div><div class="code"><div class="codehead mono"><span>● ● ●</span><span>mindset.cs</span><button id="replay-code" type="button" hidden>Repetir ↻</button></div><pre id="mindset-code"><span class="cm">// Filosofía conceptual de desarrollo</span>
 <span class="kw">while</span> (!objetivoAlcanzado)
 {
     <span class="fn">Analizar</span>();
@@ -77,4 +77,14 @@ host.classList.add('ready');status.textContent='WebGL / 3D';hint.textContent='Ar
 }
 init().catch(()=>{host.classList.remove('ready');const c=host.querySelector('canvas');if(c)c.remove();status.textContent='Modo estático';hint.textContent='El contenido sigue disponible';});
 </script>
-</body></html>
+<script>
+(()=>{const pre=document.getElementById('mindset-code'),button=document.getElementById('replay-code');if(!pre||!button)return;
+const source=pre.cloneNode(true),original=pre.innerHTML,reduce=matchMedia('(prefers-reduced-motion: reduce)');let generation=0,started=false,timer;
+const text=source.textContent;pre.setAttribute('aria-label',text);const pieces=Array.from(source.childNodes).map(n=>({text:n.textContent,cls:n.nodeType===1?n.className:null}));let active=false;
+function finish(){generation++;clearTimeout(timer);pre.innerHTML=original;pre.style.minHeight='';active=false;}
+function play(){if(reduce.matches){finish();return;}const id=++generation;clearTimeout(timer);if(!active)pre.style.minHeight=pre.getBoundingClientRect().height+'px';active=true;pre.replaceChildren();let p=0,k=0;const cursor=document.createElement('span');cursor.className='typing-cursor';cursor.setAttribute('aria-hidden','true');pre.append(cursor);let node=null;
+function next(){if(id!==generation)return;if(p>=pieces.length){timer=setTimeout(()=>{if(id===generation)finish();},850);return;}const part=pieces[p];if(k===0){node=part.cls?document.createElement('span'):document.createTextNode('');if(part.cls)node.className=part.cls;pre.insertBefore(node,cursor);}if(k>=part.text.length){p++;k=0;next();return;}const char=part.text[k++];if(part.cls)node.textContent+=char;else node.data+=char;timer=setTimeout(next,char==='\n'?125:38);}
+next();}
+button.hidden=false;button.addEventListener('click',play);reduce.addEventListener('change',()=>{if(reduce.matches)finish();});if('IntersectionObserver'in window){const obs=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!started){started=true;obs.disconnect();play();}},{threshold:.3});obs.observe(pre);}else play();
+})();
+</script></body></html>
